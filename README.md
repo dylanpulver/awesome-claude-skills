@@ -41,6 +41,7 @@ A skill is a folder containing a `SKILL.md` file — instructions, plus optional
 - [coleam00/second-brain-skills](https://github.com/coleam00/second-brain-skills) - Skills that turn Claude Code into a personal knowledge-management system.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills done seriously: CRO, copywriting, SEO, analytics, growth engineering.
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) - A hub for finding skills, agents, commands, hooks, plugins, and marketplace collections in one place.
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Skill collection for Claude Code, Cursor and Codex that plans work before coding and verifies the result with tests and formal checks.
 - [dylanpulver/claude-skills](https://github.com/dylanpulver/claude-skills) - Twenty daily-driver skills in five installable plugins: session continuity, shipping, thinking tools, launch, and skills governance.
 - [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) - Official skills for Terraform and other HashiCorp products — a good model of a vendor skill pack.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) - 66 focused full-stack developer skills, one concern per skill.
