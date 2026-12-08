@@ -78,6 +78,7 @@ A skill is a folder containing a `SKILL.md` file — instructions, plus optional
 
 - [dgreenheck/webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill) - Deep domain knowledge for building WebGPU applications with Three.js — a good template for any niche-API skill.
 - [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) - Gives your agent a real web browser as a skill rather than an MCP server — a clean example of the scripts-in-skills pattern.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed `imba-agent` skill and Streamable HTTP MCP servers giving agents prepaid spend-only virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT crypto address screening with zero crypto-withdrawal endpoints.
 
 ## Tooling
 
