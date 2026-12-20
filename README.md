@@ -41,7 +41,7 @@ A skill is a folder containing a `SKILL.md` file — instructions, plus optional
 - [coleam00/second-brain-skills](https://github.com/coleam00/second-brain-skills) - Skills that turn Claude Code into a personal knowledge-management system.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills done seriously: CRO, copywriting, SEO, analytics, growth engineering.
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) - A hub for finding skills, agents, commands, hooks, plugins, and marketplace collections in one place.
-- [dylanpulver/claude-skills](https://github.com/dylanpulver/claude-skills) - Twenty daily-driver skills in five installable plugins: session continuity, shipping, thinking tools, launch, and skills governance.
+- [dylanpulver/claude-skills](https://github.com/dylanpulver/claude-skills) - Twenty-one daily-driver skills in six installable plugins: session continuity, shipping, thinking tools, launch, documents, and skills governance.
 - [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) - Official skills for Terraform and other HashiCorp products — a good model of a vendor skill pack.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) - 66 focused full-stack developer skills, one concern per skill.
 - [jeremylongshore/claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills) - Open-source marketplace (tonsofskills.com) with hundreds of plugins and thousands of skills, plus the `ccpi` CLI.
@@ -126,4 +126,4 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ---
 
-Built by [Dylan Pulver](https://dylanpulver.com), software engineer and entrepreneur in Toronto.
+Built by [Dylan Pulver](https://dylanpulver.com), software engineer and entrepreneur.
