@@ -37,6 +37,7 @@ A skill is a folder containing a `SKILL.md` file — instructions, plus optional
 ## Skill collections & marketplaces
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) - Production-grade engineering skills (code review, debugging, performance, testing) from the Chrome engineering leader.
+- [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Claude Code skills that check web pages for SEO issues and help you plan fixes.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) - Large multi-domain pack — engineering, product, marketing, compliance — portable across Claude Code and other coding agents.
 - [coleam00/second-brain-skills](https://github.com/coleam00/second-brain-skills) - Skills that turn Claude Code into a personal knowledge-management system.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills done seriously: CRO, copywriting, SEO, analytics, growth engineering.
