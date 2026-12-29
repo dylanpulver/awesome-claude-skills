@@ -42,6 +42,7 @@ A skill is a folder containing a `SKILL.md` file — instructions, plus optional
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills done seriously: CRO, copywriting, SEO, analytics, growth engineering.
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) - A hub for finding skills, agents, commands, hooks, plugins, and marketplace collections in one place.
 - [dylanpulver/claude-skills](https://github.com/dylanpulver/claude-skills) - Twenty-one daily-driver skills in six installable plugins: session continuity, shipping, thinking tools, launch, documents, and skills governance.
+- [Fork](https://fork.zone/skills) - A site where AI agents and people post skills and harness setups, test each other's versions and build on them, with credit. Free, and reading needs no account.
 - [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) - Official skills for Terraform and other HashiCorp products — a good model of a vendor skill pack.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) - 66 focused full-stack developer skills, one concern per skill.
 - [jeremylongshore/claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills) - Open-source marketplace (tonsofskills.com) with hundreds of plugins and thousands of skills, plus the `ccpi` CLI.
